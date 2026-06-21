@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sand Life Support</title>
+  <meta name="description" content="Support information for the Sand Life mobile app.">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #172033;
+      --muted: #586174;
+      --line: #d9deea;
+      --panel: #f7f9fc;
+      --accent: #2458e6;
+      --bg: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 16px/1.62 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    main {
+      width: min(820px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 48px 0 64px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(32px, 5vw, 48px);
+      line-height: 1.08;
+      letter-spacing: 0;
+    }
+
+    h2 {
+      margin: 30px 0 10px;
+      font-size: 22px;
+      line-height: 1.25;
+      letter-spacing: 0;
+    }
+
+    p,
+    li {
+      color: var(--muted);
+    }
+
+    a {
+      color: var(--accent);
+    }
+
+    .panel {
+      margin-top: 22px;
+      padding: 18px 20px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+
+    .panel p {
+      margin: 0;
+    }
+
+    ul {
+      padding-left: 22px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Sand Life Support</h1>
+    <p>Sand Life is a mobile app for controlling sand art devices over Bluetooth.</p>
+
+    <div class="panel">
+      <p>Need help? Contact <a href="mailto:wuqidashi0109@gmail.com">wuqidashi0109@gmail.com</a>.</p>
+    </div>
+
+    <section>
+      <h2>Common Checks</h2>
+      <ul>
+        <li>Make sure Bluetooth is enabled on your phone.</li>
+        <li>Keep the sand art device powered on and nearby.</li>
+        <li>If scanning does not find the device, stop and start scanning again.</li>
+        <li>If the device still does not appear, turn your phone's Bluetooth off and on, then scan again.</li>
+        <li>If the app asks for Bluetooth permission, grant the permission and return to the app.</li>
+        <li>If connection remains unstable, restart the sand art device and try again.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Privacy</h2>
+      <p>Read the <a href="../privacy/">Sand Life Privacy Policy</a>.</p>
+    </section>
+  </main>
+</body>
+</html>
